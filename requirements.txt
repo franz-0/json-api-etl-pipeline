@@ -1,0 +1,5 @@
+dotenv
+pandas 3.0.3
+pymsql
+requests 2.34.2
+sqlalchemy 2.0.51

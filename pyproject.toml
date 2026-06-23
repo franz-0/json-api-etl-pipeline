@@ -1,0 +1,13 @@
+[project]
+name = "json-api-etl"
+version = "0.1.0"
+description = "A Bigfiner JSON-API Pipeline to pull JSON from 'https://dummyjson.com/products', transfrom into Pandas and load the data to MYSQL database."
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "dotenv",
+    "pandas>=3.0.3",
+    "pymsql",
+    "requests>=2.34.2",
+    "sqlalchemy>=2.0.51",
+]

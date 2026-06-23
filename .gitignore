@@ -1,0 +1,15 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+*.egg-info
+*.ipynb
+
+# Virtual environments
+.venv
+
+# Secret Keys
+.env
+
+# Directories
+config/
+data/
