@@ -302,6 +302,6 @@ Planned enhancements:
 
 ---
 
-## Author : Me
+## Author : Francis Benitez
 
 Created as part of my Data Engineering learning journey to strengthen skills in Python, SQL, ETL development, and database design.
